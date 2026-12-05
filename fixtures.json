@@ -1,0 +1,14 @@
+{
+  "network": {
+    "ticket": "A staff laptop can open the intranet by IP address but the name fails to resolve.",
+    "saved_response": "{\"category\": \"connectivity\"}"
+  },
+  "printer": {
+    "ticket": "Two print jobs are stuck on an office printer after a paper jam.",
+    "saved_response": "{\"category\": \"printing\"}"
+  },
+  "account": {
+    "ticket": "A new starter reports a locked directory account after repeated sign-in attempts.",
+    "saved_response": "{\"category\": \"account\"}"
+  }
+}
