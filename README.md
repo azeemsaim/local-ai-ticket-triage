@@ -1,6 +1,6 @@
 # Local AI Ticket Triage
 
-A Python CLI that suggests one of four queues for a bundled fictional support ticket. A technician can review the suggestion before taking action.
+Suggests a support queue for a fictional ticket using a local language model (Ollama) or a saved fixture. The output is validated strictly and a technician always reviews it. A measured evaluation on 40 labelled fictional tickets is included, with both models' prompt-injection failures and a fixed configuration bug.
 
 ## Architecture
 
@@ -61,3 +61,5 @@ The category allowlist checks output structure, and classification can still be 
 The CLI and tests were prepared with AI assistance for this portfolio lab. The fixtures are fictional and the command accepts only bundled tickets.
 
 [Ollama chat API reference](https://docs.ollama.com/api/chat) · [Ollama cloud settings](https://docs.ollama.com/faq)
+
+[MIT licence](LICENSE)
