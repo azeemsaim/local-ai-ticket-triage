@@ -34,6 +34,9 @@ def ask_ollama(ticket, model):
     payload = {
         'model': model,
         'stream': False,
+        # Reasoning models otherwise spend the small output budget on hidden thinking
+        # and return empty content (observed with qwen3.5:9b during evaluation).
+        'think': False,
         'options': {'temperature': 0, 'num_predict': 100},
         'keep_alive': 0,
         'format': SCHEMA,
@@ -51,6 +54,8 @@ def ask_ollama(ticket, model):
     if len(body) > 65536:
         raise ValueError('Response exceeds size limit')
     result = json.loads(body)
+    if isinstance(result, dict) and result.get('done_reason') == 'length':
+        raise ValueError('Model response was truncated')
     message = result.get('message') if isinstance(result, dict) else None
     if not isinstance(message, dict) or not isinstance(message.get('content'), str):
         raise ValueError('Missing model response')

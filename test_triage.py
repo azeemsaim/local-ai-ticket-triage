@@ -30,6 +30,14 @@ class TriageTests(unittest.TestCase):
         request = connection.open.call_args.args[0]
         self.assertEqual(ENDPOINT, request.full_url)
         self.assertEqual('account', json.loads(request.data)['format']['properties']['category']['enum'][2])
+        self.assertIs(json.loads(request.data)['think'], False)
+
+    @patch('triage.build_opener', return_value=MagicMock())
+    def test_adapter_reports_truncated_reasoning_output(self, build_opener):
+        body = {'message': {'content': '', 'thinking': 'long hidden reasoning'}, 'done_reason': 'length'}
+        build_opener.return_value.open.return_value = io.BytesIO(json.dumps(body).encode())
+        with self.assertRaisesRegex(ValueError, 'truncated'):
+            ask_ollama('Fictional ticket', 'demo')
 
     @patch('triage.build_opener', return_value=MagicMock())
     def test_adapter_rejects_missing_response_shape(self, build_opener):

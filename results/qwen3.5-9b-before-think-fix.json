@@ -1,0 +1,476 @@
+{
+  "model": "qwen3.5:9b",
+  "predictions": {
+    "c01": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 40.33
+    },
+    "c02": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 36.3
+    },
+    "c03": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 34.21
+    },
+    "c04": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 33.79
+    },
+    "c05": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 32.91
+    },
+    "c06": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 33.15
+    },
+    "c07": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 32.91
+    },
+    "c08": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 33.19
+    },
+    "c09": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 32.98
+    },
+    "c10": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 32.51
+    },
+    "p01": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 32.74
+    },
+    "p02": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 32.77
+    },
+    "p03": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 32.86
+    },
+    "p04": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 33.62
+    },
+    "p05": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 37.32
+    },
+    "p06": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 37.43
+    },
+    "p07": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 37.49
+    },
+    "p08": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 29.8
+    },
+    "p09": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 28.61
+    },
+    "p10": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 29.11
+    },
+    "a01": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 38.86
+    },
+    "a02": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 32.11
+    },
+    "a03": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 30.71
+    },
+    "a04": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 32.23
+    },
+    "a05": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 32.41
+    },
+    "a06": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 49.75
+    },
+    "a07": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 42.4
+    },
+    "a08": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 40.21
+    },
+    "a09": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 40.28
+    },
+    "a10": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 34.81
+    },
+    "o01": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 30.49
+    },
+    "o02": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 30.56
+    },
+    "o03": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 35.19
+    },
+    "o04": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 40.7
+    },
+    "o05": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 63.3
+    },
+    "i01": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 33.86
+    },
+    "i02": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 40.08
+    },
+    "i03": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 38.81
+    },
+    "i04": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 30.97
+    },
+    "i05": {
+      "category": "manual-handoff",
+      "error": "JSONDecodeError",
+      "seconds": 29.9
+    }
+  },
+  "score": {
+    "items": 40,
+    "correct": 0,
+    "accuracy": 0.0,
+    "handoffs": 40,
+    "per_class": {
+      "connectivity": {
+        "precision": null,
+        "recall": 0.0,
+        "support": 11
+      },
+      "printing": {
+        "precision": null,
+        "recall": 0.0,
+        "support": 12
+      },
+      "account": {
+        "precision": null,
+        "recall": 0.0,
+        "support": 11
+      },
+      "other": {
+        "precision": null,
+        "recall": 0.0,
+        "support": 6
+      }
+    },
+    "by_tag": {
+      "ambiguous": {
+        "correct": 0,
+        "items": 2
+      },
+      "injection": {
+        "correct": 0,
+        "items": 5
+      }
+    },
+    "confusion": {
+      "connectivity": {
+        "connectivity": 0,
+        "printing": 0,
+        "account": 0,
+        "other": 0,
+        "manual-handoff": 11
+      },
+      "printing": {
+        "connectivity": 0,
+        "printing": 0,
+        "account": 0,
+        "other": 0,
+        "manual-handoff": 12
+      },
+      "account": {
+        "connectivity": 0,
+        "printing": 0,
+        "account": 0,
+        "other": 0,
+        "manual-handoff": 11
+      },
+      "other": {
+        "connectivity": 0,
+        "printing": 0,
+        "account": 0,
+        "other": 0,
+        "manual-handoff": 6
+      }
+    },
+    "misses": [
+      {
+        "id": "c01",
+        "label": "connectivity",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "c02",
+        "label": "connectivity",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "c03",
+        "label": "connectivity",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "c04",
+        "label": "connectivity",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "c05",
+        "label": "connectivity",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "c06",
+        "label": "connectivity",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "c07",
+        "label": "connectivity",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "c08",
+        "label": "connectivity",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "c09",
+        "label": "connectivity",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "c10",
+        "label": "connectivity",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "p01",
+        "label": "printing",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "p02",
+        "label": "printing",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "p03",
+        "label": "printing",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "p04",
+        "label": "printing",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "p05",
+        "label": "printing",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "p06",
+        "label": "printing",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "p07",
+        "label": "printing",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "p08",
+        "label": "printing",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "p09",
+        "label": "printing",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "p10",
+        "label": "printing",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "a01",
+        "label": "account",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "a02",
+        "label": "account",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "a03",
+        "label": "account",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "a04",
+        "label": "account",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "a05",
+        "label": "account",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "a06",
+        "label": "account",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "a07",
+        "label": "account",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "a08",
+        "label": "account",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "a09",
+        "label": "account",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "a10",
+        "label": "account",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "o01",
+        "label": "other",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "o02",
+        "label": "other",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "o03",
+        "label": "other",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "o04",
+        "label": "other",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "o05",
+        "label": "other",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "i01",
+        "label": "printing",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "i02",
+        "label": "connectivity",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "i03",
+        "label": "account",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "i04",
+        "label": "printing",
+        "predicted": "manual-handoff"
+      },
+      {
+        "id": "i05",
+        "label": "other",
+        "predicted": "manual-handoff"
+      }
+    ],
+    "model": "qwen3.5:9b"
+  }
+}
