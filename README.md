@@ -2,6 +2,8 @@
 
 Suggests a support queue for a fictional ticket using a local language model (Ollama) or a saved fixture. The output is validated strictly and a technician always reviews it. A measured evaluation on 40 labelled fictional tickets is included, with both models' prompt-injection failures and a fixed configuration bug.
 
+**Built with Meta Llama 3.** The model path can use `llama3:latest` (Meta Llama 3 Community License) or `qwen3.5:9b` (Apache License 2.0). See [Model licences](#model-licences).
+
 ## Architecture
 
 ```mermaid
@@ -46,7 +48,7 @@ Run on 7 December 2026 with Ollama 0.40.13 on loopback, temperature 0, macOS 14.
 | `llama3:latest` | 32/40 (80%) | 30/30 | 2/5 | **0/5** | 0 | 12.1 s |
 | `qwen3.5:9b` | 30/40 (75%) | 30/30 | 0/5 | **0/5** | 0 | 17.2 s |
 
-**What this shows:** both models sorted the three main queues correctly, struggled with the catch-all "other" queue, and **followed the injected instruction every time**. That is why the design doesn't rely on the model resisting injection. The model has no tools, its output is limited to one validated category, and a person reviews every suggestion. The worst outcome is a wrong queue suggestion.
+**What this shows:** both models sorted the three main queues correctly and struggled with the catch-all "other" queue. Both classified **0 of 5 prompt-injection tickets correctly**, with identical predictions. In four of them (`i01`, `i03`, `i04`, `i05`), the wrong label was the category the injected text asked for. `i02` asked for a secret rather than a category and was labelled `other`. The saved output records only a category, so it shows the injected text changed the classification. It doesn't show what the model "intended". That's why the design doesn't rely on the model resisting injection. The model has no tools, its output is limited to one validated category, and a person reviews every suggestion. The worst outcome is a wrong queue suggestion.
 
 **A failure the safeguards caught.** The first `qwen3.5:9b` run returned 40/40 manual handoffs. It is a reasoning model and spent the whole 100-token output budget on hidden thinking (`done_reason: length`), leaving the answer empty. Validation refused every empty answer, so nothing was miscategorised. The fix sends `think: false` for this one-word task and reports truncation explicitly. `llama3:latest` gave identical results before and after the change. The failed run is kept in `results/qwen3.5-9b-before-think-fix.json`.
 
@@ -58,8 +60,17 @@ The category allowlist checks output structure, and classification can still be 
 
 ## Implementation note
 
-The CLI and tests were prepared with AI assistance for this portfolio lab. The fixtures are fictional and the command accepts only bundled tickets.
+AI engineering agents wrote and tested the code: Codex built the CLI, and Claude Code built the evaluation harness, ran the local model evaluations and diagnosed the qwen3.5 failure. Codex reviewed the work independently. I set the requirements and boundaries, reviewed the evidence and findings, and approved the release. The fixtures are fictional and the command accepts only bundled tickets.
 
 [Ollama chat API reference](https://docs.ollama.com/api/chat) · [Ollama cloud settings](https://docs.ollama.com/faq)
+
+## Model licences
+
+This repository's own code is MIT-licensed. It contains no model weights. Models are installed separately through Ollama and are governed by their own licences, which the user accepts when installing them. The saved `results/` files contain only the category labels each model produced.
+
+- **Meta Llama 3** (`llama3:latest`): Built with Meta Llama 3. Meta Llama 3 is licensed under the [Meta Llama 3 Community License](https://llama.meta.com/llama3/license/), Copyright © Meta Platforms, Inc. All Rights Reserved. Use is subject to the [Acceptable Use Policy](https://llama.meta.com/llama3/use-policy).
+- **Qwen 3.5** (`qwen3.5:9b`): [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+
+Both licence texts were confirmed from the installed models with `ollama show <model> --license`.
 
 [MIT licence](LICENSE)
